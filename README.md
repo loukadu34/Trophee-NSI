@@ -1,2 +1,1 @@
 # Trophée-NSI
-## Équipe Cel
