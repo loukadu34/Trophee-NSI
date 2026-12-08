@@ -1,10 +1,10 @@
 # Trophée-NSI
 
-##  Équipe Mathis Preaux  / Max Boyer  / Célestin Dusseau--Ferté
+##  Équipe Mathis Preaux  / Max Boyer  / Célestin Dusseau--Ferté / Louka JSPquois
 
 
 tjr faire git pull avant de modifier et pour enregistrer faut faire : <br>
-git add .<br>
+git add . (noubliez pas le point)<br>
 git commit -m "Description de ce qui a été fait" <br>
 git push <br>
 Tout dans le terminal et n'oubliez pas de contôle S pour sauvgarder sinon sa marche pas<br><br>
