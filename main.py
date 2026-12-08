@@ -2,8 +2,8 @@ import pygame
 
 pygame.init()
 
-fenetre = pygame.display.set_mode((1400, 700))
-pygame.display.set_caption("Pas de nom")
+fenetre = pygame.display.set_mode((1000, 600))
+pygame.display.set_caption("Trophees NSI")
 
 running = True
 
