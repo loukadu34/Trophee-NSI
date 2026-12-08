@@ -12,6 +12,6 @@ Tout dans le terminal et n'oubliez pas de contôle S pour sauvgarder sinon sa ma
 Pour coder et pour avoir une fenetre qui s'ouvre il faut avoir PYGAME<br>
 Tuto pour installer pygame (tout dans le teminal) : <br>
 python -m pip install pygame <br>
-Pour savoir si sa marche rendez vous dans main.py et appuyez sur le triangle en haut a droite, normalement ya une fenetre frise qui s'ouvre;<br>
+Pour savoir si sa marche rendez vous dans main.py et appuyez sur le triangle en haut a droite, normalement ya une fenetre Grise qui s'ouvre;<br>
 Si sa marche pas demandez a chat gpt 
 
