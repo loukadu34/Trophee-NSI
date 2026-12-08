@@ -1,6 +1,6 @@
 # Trophée-NSI
 
-##  Équipe Mathis Preaux  / Max Boyer  / Célestin Dusseau--Ferté / Louka JSPquois
+##  Équipe Mathis Preaux  / Max Boyer  / Célestin Dusseau--Ferté / Louka JSPquoi
 
 
 tjr faire git pull avant de modifier et pour enregistrer faut faire : <br>
