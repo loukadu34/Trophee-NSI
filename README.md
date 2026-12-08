@@ -1,10 +1,13 @@
 # Trophée-NSI
+
 ##  Équipe Mathis Preaux  / Max Boyer  / Célestin Dusseau--Ferté
-# tjr faire git pull avant de modifier et pour enregistrer faut faire : 
-# git add README.md
-# git commit -m "Description de ce qui a été fait"
-# git push 
-# Tout dans le terminal
+
+
+tjr faire git pull avant de modifier et pour enregistrer faut faire : 
+git add README.md
+git commit -m "Description de ce qui a été fait"
+git push 
+Tout dans le terminal
 
 
 
