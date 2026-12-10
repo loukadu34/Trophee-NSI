@@ -1,12 +1,33 @@
 # Trophée-NSI
-<<<<<<< HEAD
-## Equipe 
 
-Flandin Louka
-=======
-<<<<<<< HEAD
-##  Équipe Mathis Preaux Max Boyer Célestin Dusseau--Ferté
-Test Max
-=======
->>>>>>> 9abdf7a385936dbcc1101478204739a3403d6655
->>>>>>> 4e82d81e7053c487e92cbb52e6d9b2bac363e7f5
+## Équipe
+
+Mathis Preaux / Max Boyer / Célestin Dusseau-Ferté / Louka Flandin
+
+Avant de modifier le projet, faites toujours :
+
+```bash
+git pull
+```
+
+Pour enregistrer vos modifications :
+
+```bash
+git add .
+git commit -m "Description de ce qui a été fait"
+git push
+```
+
+Pensez à enregistrer le fichier avec `Ctrl+S` avant de lancer les commandes.
+
+## Pygame
+
+Pour coder et afficher une fenêtre, il faut installer Pygame :
+
+```bash
+python -m pip install pygame
+```
+
+Ouvrez ensuite `main.py` et cliquez sur le triangle en haut à droite. Une fenêtre grise devrait s'ouvrir.
+
+Si cela ne fonctionne pas, demandez de l'aide.
