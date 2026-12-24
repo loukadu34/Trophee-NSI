@@ -45,35 +45,16 @@ Le jeu se déroule dans plusieurs parties du corps humain. Chaque niveau représ
 
 ### Niveau 1 — Le cerveau
 
-- Tutoriel pour apprendre à jouer
-- Ennemis : virus et bactéries
-- Défenses : macrophages et anticorps
-
 ### Niveau 2 — Le cœur
-
-- Ennemis : agents infectieux
-- Défenses : cellules immunitaires améliorées
-- Objectif : survivre à plusieurs vagues d'ennemis
 
 ### Niveau 3 — Les poumons
 
-- Ennemis : virus et bactéries respiratoires
-- Défenses : anticorps spécialisés
-- Objectif : protéger plusieurs chemins d'invasion
-
 ### Niveau 4 — Le foie
 
-- Ennemis : agents infectieux et substances toxiques
-- Défenses : nouvelles unités
-- Objectif : protéger plusieurs zones simultanément
+### Niveau 5 — Les cellules 
 
-### Niveau 5 — Les cellules (boss final)
 
-- Ennemis : cellules anormales qui se multiplient
-- Défenses : cellules immunitaires spécialisées
-- Objectif : découvrir le rôle du système immunitaire face aux cellules anormales
 
-> **Précision scientifique :** le cancer n'est pas un virus. Il correspond à une multiplication incontrôlée de cellules anormales.
 
 ## Mécaniques du jeu
 
