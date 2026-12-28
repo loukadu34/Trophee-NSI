@@ -1,2 +1,1 @@
-# Projet Trophées NSI 2026-2027
-# Python 3
+pygame>=2.0

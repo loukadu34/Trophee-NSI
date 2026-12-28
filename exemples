@@ -1,1 +1,12 @@
+"""Exemple simple pour relier un personnage a la grille."""
 
+from sources.grid import Grid
+
+
+chemin = [(2, 0), (2, 1), (2, 2)]
+grille = Grid(nb_columns=5, nb_rows=5, path=chemin)
+
+
+def placer_personnage(grille, row, column, personnage):
+    """Place dans la grille un personnage cree par un autre module."""
+    return grille.set_warrior(row, column, personnage)

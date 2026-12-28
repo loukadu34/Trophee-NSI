@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>BIODEFENSE — intérieur du corps</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      background: radial-gradient(ellipse at center, #542036 0%, #28101e 60%, #120910 100%);
+    }
+    main {
+      text-align: center;
+    }
+    #grid {
+      display: inline-grid;
+      grid-template-columns: repeat(10, 25px);
+      grid-template-rows: repeat(10, 25px);
+      border: 3px solid #6d263d;
+      box-shadow: 0 0 28px rgba(232, 65, 105, 0.35);
+    }
+    .cell {
+      position: relative;
+      width: 25px;
+      height: 25px;
+      box-sizing: border-box;
+      border: 1px solid rgba(88, 26, 48, 0.45);
+      background:
+        radial-gradient(ellipse at 28% 24%, rgba(255, 229, 231, 0.42), transparent 48%),
+        radial-gradient(ellipse at 78% 78%, rgba(112, 31, 59, 0.24), transparent 54%),
+        linear-gradient(145deg, #d78b9b, #ad536e);
+    }
+    .cell.placeable {
+      cursor: pointer;
+    }
+    .cell.placeable:hover {
+      outline: 2px solid #fff2c7;
+      z-index: 1;
+    }
+    .cell.selected {
+      outline: 2px solid #fff2c7;
+      outline-offset: -2px;
+      z-index: 1;
+    }
+    .path {
+      background:
+        radial-gradient(ellipse at center, rgba(255, 153, 167, 0.38), transparent 72%),
+        linear-gradient(135deg, #891b38, #d83d59 52%, #861b3a);
+      box-shadow: inset 0 0 7px rgba(255, 183, 193, 0.36);
+    }
+    .spawn::after {
+      content: "";
+      position: absolute;
+      top: 7px;
+      left: 4px;
+      width: 0;
+      height: 0;
+      border-top: 5px solid transparent;
+      border-bottom: 5px solid transparent;
+      border-left: 9px solid #fff2c7;
+      filter: drop-shadow(0 0 3px #ffb85c);
+    }
+    .finish::after {
+      content: "";
+      position: absolute;
+      inset: 5px;
+      border: 2px solid #fff2c7;
+      border-radius: 50%;
+      box-shadow: 0 0 6px #ffb85c;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <p>Cliquez sur une case libre pour choisir l’emplacement du warrior allié.</p>
+    <div id="grid"></div>
+  </main>
+  <script>
+    const rows = 10;
+    const columns = 10;
+    const path = [
+      [8, 0], [8, 1], [8, 2], [8, 3],
+      [7, 3], [6, 3], [5, 3], [4, 3],
+      [4, 4], [4, 5], [4, 6],
+      [3, 6], [2, 6], [2, 7], [2, 8], [2, 9]
+    ];
+
+    const grid = document.getElementById("grid");
+    let selectedCell = null;
+
+    function isPathCell(row, column) {
+      for (let index = 0; index < path.length; index++) {
+        if (path[index][0] === row && path[index][1] === column) {
+          return true;
+        }
+      }
+      return false;
+    }
+
+    function selectCell(cell, row, column) {
+      if (selectedCell !== null) {
+        selectedCell.classList.remove("selected");
+      }
+      selectedCell = cell;
+      cell.classList.add("selected");
+
+      grid.dispatchEvent(new CustomEvent("warrior-placement", {
+        bubbles: true,
+        detail: { row: row, column: column }
+      }));
+    }
+
+    for (let row = 0; row < rows; row++) {
+      for (let column = 0; column < columns; column++) {
+        const cell = document.createElement("div");
+        cell.className = "cell";
+        if (isPathCell(row, column)) {
+          cell.classList.add("path");
+        } else {
+          cell.classList.add("placeable");
+          cell.setAttribute("role", "button");
+          cell.setAttribute("tabindex", "0");
+          cell.setAttribute(
+            "aria-label",
+            "Case libre, ligne " + (row + 1) + ", colonne " + (column + 1) + ", choisir comme emplacement"
+          );
+
+          cell.addEventListener("click", function() {
+            selectCell(cell, row, column);
+          });
+          cell.addEventListener("keydown", function(event) {
+            if (event.key === "Enter" || event.key === " ") {
+              event.preventDefault();
+              selectCell(cell, row, column);
+            }
+          });
+        }
+        if (row === 8 && column === 0) {
+          cell.classList.add("spawn");
+        }
+        if (row === 2 && column === 9) {
+          cell.classList.add("finish");
+        }
+        grid.appendChild(cell);
+      }
+    }
+  </script>
+</body>
+</html>
