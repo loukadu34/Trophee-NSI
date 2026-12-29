@@ -107,3 +107,10 @@ Pour ajouter une dimension pédagogique, le jeu intégrera un **Codex médical**
 - Le fonctionnement des lymphocytes
 - Le fonctionnement du système immunitaire
 - La multiplication des cellules anormales
+  
+```bash
+MODIFICATION DU CODE ET COMPRÉHENSION : 
+- des commentaires ont été rédigé pour faciliter la compréhension.
+- il est important de lire le code avant de le modifier pour ne pas faire d’erreur et ainsi le fausser.
+- modifier uniquement les thermes généraux comme "warrior" qui devront être remplacer par les différentes variables qui seront créer.
+```
